@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://github.com/ImKreepy/ACE-Medical-Extended/blob/master/tree/main/addons/main/logos/tga/ame_logoTitle_shadow_ca.tga" width="480">
+    <img src="https://github.com/ImKreepy/ACE-Medical-Extended/blob/master/tree/main/addons/main/logos/ame_logoTitle_shadow_ca.png" width="480">
 </p>
 
 <p align="center">
