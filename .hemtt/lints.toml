@@ -1,0 +1,12 @@
+[stringtables.usage]
+options.ignore = [
+    "str_ace_medical_damage_unsci_blamitewound",
+]
+
+[sqf.var_all_caps]
+options.ignore = [
+    "ACE_*",
+    "VAR_*",
+    "ALL_*",
+    "DEFAULT_*",
+]

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="AME">
+    <Package name="Treatment">
+        <Key ID="STR_AME_TREATMENT_ACTIONS_DIRECTPRESSURE">
+            <English>Apply Direct Pressure</English>
+        </Key>
+        <Key ID="STR_AME_TREATMENT_ACTIONS_PACKWOUND">
+            <English>Pack Wound</English>
+        </Key>
+        <Key ID="STR_AME_TREATMENT_ACTIVITY_DIRECTPRESSURE_START">
+            <English>%1 is applying direct pressure to the %2</English>
+        </Key>
+        <Key ID="STR_AME_TREATMENT_ACTIVITY_DIRECTPRESSURE_STOP">
+            <English>%1 stopped applying direct pressure to the %2</English>
+        </Key>
+        <Key ID="STR_AME_TREATMENT_ACTIVITY_PACKWOUND">
+            <English>%1 has packed wound</English>
+        </Key>
+        <Key ID="STR_AME_TREATMENT_DIRECTPRESSURE_ALREADY">
+            <English>Patient's limb already has direct pressure applied</English>
+        </Key>
+        <Key ID="STR_AME_TREATMENT_DIRECTPRESSURE_STOP">
+            <English>Stop appling pressure</English>
+        </Key>
+        <Key ID="STR_AME_TREATMENT_PROGRESS_PACKWOUND">
+            <English>Packing Wounds...</English>
+        </Key>
+    </Package>
+</Project>

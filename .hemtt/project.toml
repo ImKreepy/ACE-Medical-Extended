@@ -1,0 +1,40 @@
+name = "ACE: Medical Extended"
+prefix = "ame"
+mainprefix = "ik"
+author = "Im Kreepy"
+
+[files]
+include = [
+    "LICENSE.txt",
+    "CHANGELOG.md",
+    "DESCRIPTION.md",
+]
+exclude = [
+    "addons/main/logos/pngs/*.png",
+    "COPYING",
+]
+
+[version]
+path = "addons/main/script_version.hpp"
+git_hash = 0
+
+[hemtt.release]
+sign = true
+archive = true
+
+[hemtt.launch.default]
+workshop = [
+    "450814997",    # CBA
+    "463939057",    # ACE
+    "1779063631",   # ZEI
+    "3499977893",   # Advanced Dev Tools
+]
+mission = "Test.VR"
+executable = "arma3profiling_x64" # Default: "arma3_x64"
+file_patching = true # Default: true
+binarize = false # Default: false
+rapify = true # Default: true 
+
+[hemtt.publish]
+description = "DESCRIPTION.md"
+changelog = "CHANGELOG.md"

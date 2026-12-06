@@ -1,0 +1,14 @@
+PREP(canBandage);
+PREP(canDirectPressure);
+PREP(canPack);
+PREP(findMostEffectiveWounds_Bandage);
+PREP(findMostEffectiveWounds_Packing);
+PREP(fullHealLocal);
+PREP(getBandageTime);
+PREP(getPackingTime);
+PREP(handleBandageOpening);
+PREP(handleDirectPressure);
+PREP(handlePackOpening);
+PREP(packWound);
+PREP(packWoundLocal);
+PREP(startDirectPressure);
