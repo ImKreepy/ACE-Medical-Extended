@@ -12,6 +12,7 @@ include = [
 exclude = [
     "addons/main/logos/pngs/*.png",
     "COPYING",
+    "workshop/",
 ]
 
 [version]
@@ -34,7 +35,3 @@ executable = "arma3profiling_x64" # Default: "arma3_x64"
 file_patching = true # Default: true
 binarize = false # Default: false
 rapify = true # Default: true 
-
-[hemtt.publish]
-description = "DESCRIPTION.md"
-changelog = "CHANGELOG.md"
