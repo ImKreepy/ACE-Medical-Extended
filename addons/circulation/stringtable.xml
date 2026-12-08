@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="AME">
+    <Package name="Circulation">
+        <Key ID="STR_AME_CIRCULATION_ACTIONS_DIRECTPRESSURE">
+            <English>Apply Direct Pressure</English>
+        </Key>
+        <Key ID="STR_AME_CIRCULATION_ACTIVITY_DIRECTPRESSURE_START">
+            <English>%1 is applying direct pressure to the %2</English>
+        </Key>
+        <Key ID="STR_AME_CIRCULATION_ACTIVITY_DIRECTPRESSURE_STOP">
+            <English>%1 stopped applying direct pressure to the %2</English>
+        </Key>
+        <Key ID="STR_AME_CIRCULATION_DIRECTPRESSURE_ALREADY">
+            <English>Patient's limb already has direct pressure applied</English>
+        </Key>
+        <Key ID="STR_AME_CIRCULATION_DIRECTPRESSURE_STOP">
+            <English>Stop appling pressure</English>
+        </Key>
+    </Package>
+</Project>
