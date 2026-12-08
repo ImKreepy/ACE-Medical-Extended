@@ -11,7 +11,7 @@
  * None
  *
  * Example:
- * [cursorTarget, "leftLeg"] call ame_treatment_fnc_handleDirectPressure;
+ * [cursorTarget, "leftLeg"] call ame_circulation_fnc_handleDirectPressure;
  *
  * Public: No
  */

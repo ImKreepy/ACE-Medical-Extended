@@ -12,7 +12,7 @@
  * Can Apply Pressure <BOOL>
  *
  * Example:
- * [player, cursorTarget, "Head"] call ame_treatment_fnc_canDirectPressure
+ * [player, cursorTarget, "Head"] call ame_circulation_fnc_canDirectPressure
  *
  * Public: No
  */

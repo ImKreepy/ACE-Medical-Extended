@@ -12,7 +12,7 @@
  * None
  *
  * Example:
- * [player, cursorObject, "Head"] call ame_treatment_fnc_startDirectPressure
+ * [player, cursorObject, "Head"] call ame_circulation_fnc_startDirectPressure
  *
  * Public: No
  */
