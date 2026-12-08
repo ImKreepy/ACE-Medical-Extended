@@ -7,7 +7,7 @@ author = "Im Kreepy"
 include = [
     "LICENSE.txt",
     "CHANGELOG.md",
-    "DESCRIPTION.md",
+    "DESCRIPTION.txt",
 ]
 exclude = [
     "addons/main/logos/pngs/*.png",
