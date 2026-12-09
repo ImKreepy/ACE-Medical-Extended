@@ -41,5 +41,6 @@ params [
 } forEach [
 
     [VAR_PACKED_WOUNDS, createHashMap],
-    [VAR_PRESSURED_LIMBS, createHashMap]
+    [VAR_PRESSURED_LIMBS, createHashMap],
+    [VAR_AIRWAY_STATUS, [0, 0, 0]]
 ];

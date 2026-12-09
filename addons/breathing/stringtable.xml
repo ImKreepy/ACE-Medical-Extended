@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="AME">
+    <Package name="Breathing">
+        <Key ID="STR_AME_BREATHING_ACTIONS_CLEARAIRWAYS">
+            <English>Clear Airways</English>
+        </Key>
+        <Key ID="STR_AME_BREATHING_ACTIONS_CLEARAIRWAYS_PROGRESS">
+            <English>Clearing Airways...</English>
+        </Key>
+        <Key ID="STR_AME_BREATHING_ACTIONS_CHECKAIRWAYS">
+            <English>Check Airways</English>
+        </Key>
+        <Key ID="STR_AME_BREATHING_ACTIONS_CHECKAIRWAYS_PROGRESS">
+            <English>Checking Airways...</English>
+        </Key>
+        <Key ID="STR_AME_BREATHING_ACTIONS_PROTECTAIRWAYS">
+            <English>Protect Airways</English>
+        </Key>
+        <Key ID="STR_AME_BREATHING_ACTIONS_PROTECTAIRWAYS_PROGRESS">
+            <English>Protecting Airways...</English>
+        </Key>
+    </Package>
+</Project>

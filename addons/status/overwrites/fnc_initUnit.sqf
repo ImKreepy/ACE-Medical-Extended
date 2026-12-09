@@ -41,6 +41,7 @@ if (_isRespawn) then {
     _unit setVariable [VAR_HEMORRHAGE, 0, true];
     _unit setVariable [VAR_SPO2, DEFAULT_SPO2, true];
     _unit setVariable [VAR_OXYGEN_DEMAND, 0, true];
+    _unit setVariable [VAR_AIRWAY_STATUS, [0, 0, 0], true];
 
     // - Pain ---------------------------------------------------------------------
     _unit setVariable [VAR_PAIN, 0, true];

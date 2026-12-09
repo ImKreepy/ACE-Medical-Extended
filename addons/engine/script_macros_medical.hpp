@@ -66,4 +66,4 @@
 
 #define GET_PACKED_WOUNDS(unit)     (unit getVariable [VAR_PACKED_WOUNDS, createHashMap])
 #define GET_PRESSURED_LIMBS(unit)   (unit getVariable [VAR_PRESSURED_LIMBS, createHashMap])
-#define GET_AIRWAY_STATUS(unit)     (unit getVariable [VAR_AIRWAY_STATUS, [0, 0]]) // [isAirwayClear, isAirwayProtected] BOOL
+#define GET_AIRWAY_STATUS(unit)     (unit getVariable [VAR_AIRWAY_STATUS, [0, 0, 0]]) // [isAirwayClear, isAirwayProtected, isDiagnosed] BOOL
