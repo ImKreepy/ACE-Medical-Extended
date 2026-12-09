@@ -20,7 +20,7 @@
             <English>Direct Pressure Reduction</English>
         </Key>
         <Key ID="STR_AME_CIRCULATION_DIRECTPRESSURE_REDUCTION_DESC">
-            <English>Amount of bleeding reduced when applying direct pressure</English>
+            <English>Percentage of bleeding reduced when applying direct pressure</English>
         </Key>
     </Package>
 </Project>
