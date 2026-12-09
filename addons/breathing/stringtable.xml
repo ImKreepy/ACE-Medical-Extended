@@ -19,5 +19,11 @@
         <Key ID="STR_AME_BREATHING_ACTIONS_PROTECTAIRWAYS_PROGRESS">
             <English>Protecting Airways...</English>
         </Key>
+        <Key ID="STR_AME_BREATHING_COMPLICATIONS_ENABLED">
+            <English>Complications Enabled</English>
+        </Key>
+        <Key ID="STR_AME_BREATHING_COMPLICATIONS_ENABLED_DESC">
+            <English>Enable airway complications</English>
+        </Key>
     </Package>
 </Project>
