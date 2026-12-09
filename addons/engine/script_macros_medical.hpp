@@ -60,7 +60,10 @@
 #define IS_MEDICAL_ACTIVITY(unit)   (unit getVariable [VAR_MEDICAL_ACTIVITY, MEDICAL_ACTIVITY])
 // ----- ACE Macros End -----
 
-#define VAR_PACKED_WOUNDS           QUOTE(DOUBLES(PREFIX,packedWounds))
-#define VAR_PRESSURED_LIMBS         QUOTE(DOUBLES(PREFIX,pressuredLimbs))
+#define VAR_PACKED_WOUNDS           EGVAR(treatment,packedWounds)
+#define VAR_PRESSURED_LIMBS         EGVAR(circulation,pressuredLimbs)
+#define VAR_AIRWAY_STATUS           EGVAR(breathing,airwayStatus)
+
 #define GET_PACKED_WOUNDS(unit)     (unit getVariable [VAR_PACKED_WOUNDS, createHashMap])
 #define GET_PRESSURED_LIMBS(unit)   (unit getVariable [VAR_PRESSURED_LIMBS, createHashMap])
+#define GET_AIRWAY_STATUS(unit)     (unit getVariable [VAR_AIRWAY_STATUS, [0, 0]]) // [isAirwayClear, isAirwayProtected] BOOL
