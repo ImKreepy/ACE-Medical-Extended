@@ -14,7 +14,13 @@
             <English>Patient's limb already has direct pressure applied</English>
         </Key>
         <Key ID="STR_AME_CIRCULATION_DIRECTPRESSURE_STOP">
-            <English>Stop appling pressure</English>
+            <English>Stop applying pressure</English>
+        </Key>
+        <Key ID="STR_AME_CIRCULATION_DIRECTPRESSURE_REDUCTION">
+            <English>Direct Pressure Reduction</English>
+        </Key>
+        <Key ID="STR_AME_CIRCULATION_DIRECTPRESSURE_REDUCTION_DESC">
+            <English>Amount of bleeding reduced when applying direct pressure</English>
         </Key>
     </Package>
 </Project>

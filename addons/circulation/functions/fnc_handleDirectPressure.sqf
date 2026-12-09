@@ -22,11 +22,12 @@ if (_patient getVariable [QGVAR(DirectPressure_PFH), -1] != -1) exitWith {};
 
 private _openWounds = GET_OPEN_WOUNDS(_patient);
 
-private _reduction = 0.5;
+private _reduction = GVAR(DirectPressure_Reduction) / 100;
 
 {
     _x params ["", "", "_bleeding"];
-    _bleeding = _bleeding * _reduction;
+    _reduction = _bleeding * _reduction;
+    _bleeding = _bleeding - _reduction;
     _x set [2, _bleeding];
 
 } forEach (_openWounds get _bodyPart);
@@ -47,7 +48,7 @@ private _PFH = [{
 
         {
             _x params ["", "", "_bleeding"];
-            _bleeding = _bleeding / _reduction;
+            _bleeding = _bleeding + _reduction;
             _x set [2, _bleeding];
 
         } forEach (_openWounds get _bodyPart);

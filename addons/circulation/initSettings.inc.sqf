@@ -1,0 +1,8 @@
+[
+    QGVAR(DirectPressure_Reduction),
+    "SLIDER",
+    [CSTRING(DIRECTPRESSURE_REDUCTION), CSTRING(DIRECTPRESSURE_REDUCTION_DESC)],
+    [PREFIX_BEAUTIFIED, COMPONENT_BEAUTIFIED],
+    [10%, 100%, 50%],
+    1
+] call CBA_fnc_addSetting;
