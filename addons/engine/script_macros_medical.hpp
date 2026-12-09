@@ -58,6 +58,12 @@
 #define VAR_MEDICAL_ACTIVITY        ACEQGVAR(medical,medicalActivity)
 #define MEDICAL_ACTIVITY            ACEGVAR(medical,const_medicalActivity)
 #define IS_MEDICAL_ACTIVITY(unit)   (unit getVariable [VAR_MEDICAL_ACTIVITY, MEDICAL_ACTIVITY])
+
+#define TREATMENT_LOCATIONS_ALL 0
+#define TREATMENT_LOCATIONS_VEHICLES 1
+#define TREATMENT_LOCATIONS_FACILITIES 2
+#define TREATMENT_LOCATIONS_VEHICLES_AND_FACILITIES 3
+#define TREATMENT_LOCATIONS_NONE 4
 // ----- ACE Macros End -----
 
 #define VAR_PACKED_WOUNDS           EGVAR(treatment,packedWounds)

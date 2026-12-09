@@ -6,3 +6,5 @@
 //#define DISABLE_COMPILE_CACHE
 
 #include "\ik\ame\addons\main\script_macros.hpp"
+
+#include "\ik\ame\addons\engine\script_macros_medical.hpp"
